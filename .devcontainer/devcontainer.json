@@ -1,0 +1,8 @@
+{
+  "name": "Atelier DevOps",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+  "features": { "ghcr.io/devcontainers/features/powershell:1": {} },
+  "customizations": { "vscode": {
+    "extensions": ["ms-vscode.powershell"],
+    "settings": { "terminal.integrated.defaultProfile.linux": "pwsh" } } }
+}
